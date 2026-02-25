@@ -11,7 +11,7 @@ This is Sarah's storyboard, inspired by the user persona of Sarah Thompson.
 
 # 7.3 User Flow Chart
 
-<img width="8019" height="4994" alt="usf-1" src="https://github.com/user-attachments/assets/9924fe4c-316f-4469-a476-0dc943cd63ca" />
+<img width="8019" height="1350" alt="usf-1" src="https://github.com/user-attachments/assets/9924fe4c-316f-4469-a476-0dc943cd63ca" />
 
 This diagram shows all possible user journeys through the Health Companion app, including authentication, feature navigation, action paths for each screen, and task completion flows. The three key user journeys are:
 

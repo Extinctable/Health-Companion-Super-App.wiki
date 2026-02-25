@@ -4,7 +4,8 @@ Sketches in this case are redundant because the wireframes were created to close
 
 # 7.2 Story board
 
-<img width="1024" height="1536" alt="storyboard-1" src="https://github.com/user-attachments/assets/234e820a-96ef-44dd-8c67-85840b1e3936" />
+<img width="761" height="553" alt="storyboard-1" src="https://github.com/user-attachments/assets/00655534-37ba-4e6e-b9c9-a00efa34572c" />
+
 
 This is Sarah's storyboard, inspired by the user persona of Sarah Thompson.
 
